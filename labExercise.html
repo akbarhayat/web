@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Meta Tags -->
+    <meta charset="UTF-8">
+    <meta name="description" content="Lab 02 - HTML Basics | CS 224L UET Peshawar">
+    <meta name="keywords" content="HTML, Lab02, UET, Web Technologies">
+    <meta name="author" content="Akbar Hayat">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Lab 02 - HTML Basics</title>
+</head>
+<body>
+
+
+    <h1>Heading 1 </h1>
+    <h2>Heading 2 </h2>
+    <h3>Heading 3 /h3>
+    <h4>Heading 4</h4>
+    <h5>Heading 5</h5>
+    <h6>Heading 6 - Smallest Heading</h6>
+
+    <hr>
+
+    <p>
+        This is a sample paragraph for <strong>CS 224L Web Technologies</strong>.
+        We are learning <em>HTML basics</em> in this lab.
+        HTML helps us structure web content.
+    </p>
+
+    <p>
+        This text is <mark>highlighted</mark> using mark tag.
+        This text is <small>smaller text</small>.
+    </p>
+
+    Line break example:<br>
+    University of Engineering & Technology,<br>
+    Peshawar.
+
+    <hr>
+
+    <!-- ========================= -->
+    <!-- Part B: Links -->
+    <!-- ========================= -->
+
+    <h2>Hyperlinks Section</h2>
+
+    <h3>Absolute Links</h3>
+    <a href="https://www.google.com" target="_blank">Visit Google</a><br>
+    <a href="https://www.uetpeshawar.edu.pk" target="_blank">
+        Visit UET Peshawar
+    </a>
+
+    <h3>Relative Links</h3>
+    <a href="index.html">Go to Home Page</a><br>
+    <a href="profile.html">Go to Profile Page</a>
+
+    <h3>Email & Telephone Links</h3>
+    <a href="mailto:9095akbarkhan@gmail.com">Send Email</a><br>
+    <a href="tel:+923001234567">Call Now</a>
+
+    <h3>Anchor Link (Same Page)</h3>
+    <a href="#images-section">Go to Images Section</a>
+
+    <hr>
+
+    <!-- ========================= -->
+    <!-- Images Section -->
+    <!-- ========================= -->
+
+    <h2 id="images-section">Images Section</h2>
+
+    <h3>Basic Image</h3>
+    <img src="akbar.jpeg" alt="Student Profile Picture" width="200">
+
+    <h3>Image with Width and Height</h3>
+    <img src="akbar.jpeg" alt="Resized Image" width="150" height="150">
+
+    <h3>Image as a Link</h3>
+    <a href="https://www.uetpeshawar.edu.pk" target="_blank">
+        <img src="data:image/png;base64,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" alt="UET Link Image" width="120">
+    </a>
+
+    <hr>
+
+    <footer>
+        <p>
+            CS 224L Web Technologies <br>
+            Mr. Mohammad, Lecturer <br>
+            Department of Computer Science <br>
+            University of Engineering & Technology, Peshawar
+        </p>
+    </footer>
+
+</body>
+</html>
